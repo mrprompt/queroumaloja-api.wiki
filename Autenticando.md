@@ -1,5 +1,5 @@
-URI: /login/
-Método: POST
-Parâmetros:
+* URI: /login/
+* Método: POST
+* Parâmetros:
   - (string) email
   - (string) password
