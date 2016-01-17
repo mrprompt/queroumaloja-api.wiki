@@ -1,13 +1,12 @@
+
 ```
 {
-    "status": "novo",
-    "token": "test_transaction_e4rXMGYtsqcBJW1yw6L6LIWwTzHz4w",
+    "token": <pagarme-token>,
     "items": [
         {
-            "produto": "569136da3828f82620b112de", 
-            "quantidade": 5
+            "produto": <produto-id>, 
+            "quantidade": <quantidade>
         }
-    ],
-    "valor": 100
+    ]
 }
 ```
