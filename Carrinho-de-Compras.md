@@ -1,7 +1,7 @@
 
 ```
 {
-    "token": <pagarme-token>,
+    "token": <token>,
     "items": [
         {
             "produto": <produto-id>, 
