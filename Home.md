@@ -1,8 +1,6 @@
 # Bem vindo a Wiki da Loja
 
-A API provê um gerenciamento completo dos produtos a serem exibidos em seu site.
-
-Com uma interface simples, é rápida a integração com seu site.
+A API provê um gerenciamento completo dos produtos, carrinho de compras e venda via Pagar-me.
 
 ## Páginas
 - [Autenticando](Autenticando)
