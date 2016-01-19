@@ -1,1 +1,4 @@
-Welcome to the publiciti-api wiki!
+# Bem vindo a Wiki da Loja
+
+## Páginas
+- [Autenticando](Autenticando)
