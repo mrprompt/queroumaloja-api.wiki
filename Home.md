@@ -1,12 +1,11 @@
 # Bem vindo a Wiki da Loja
 
-A API provê um gerenciamento completo dos produtos, carrinho de compras e venda via Pagar-me.
+A API provê um gerenciamento simples dos produtos e venda via Pagar-me.
 
 ## Páginas
-- [Autenticando](Autenticando)
 - [Avisos da Tela Inicial](Avisos)
 - [Busca de Produtos](Busca)
-- [Carrinho de Compras](Carrinho-de-Compras)
+- [Carrinho de Compras](Carrinho)
 - [Oferta de Emprego](Emprego)
 - [Equipe](Equipe)
 - [Parceiros](Parceiro)
