@@ -1,3 +1,7 @@
+### Visualizando dados do site atual
+- método: GET
+- uri: /
+
 ### Cadastrar Site
 - método: POST
 - uri: /site/
