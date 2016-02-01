@@ -15,7 +15,7 @@
 - parâmetros
   - token (string)
   - tipo (string "local" | "pagarme")
-  - valor (real)
+  - valor (inteiro)
   - items (array)
     - produto (string)
     - quantidade (inteiro)
@@ -26,7 +26,7 @@
 - token: sim
 - parâmetros
   - token (string)
-  - valor (real)
+  - valor (inteiro)
   - produto (string)
   - quantidade (inteiro)
 
