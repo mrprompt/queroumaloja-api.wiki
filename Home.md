@@ -1,5 +1,3 @@
-# Bem vindo a Wiki da Loja
-
 A API provê um gerenciamento simples dos produtos e venda online.
 
 - integração com [Pagar-me](http://www.pagar.me)
