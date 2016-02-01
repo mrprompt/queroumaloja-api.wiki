@@ -1,10 +1,12 @@
 ### Listar
 - método: GET
 - uri: /slide/
+- token: não
 
 ### Adicionar
 - método: POST
 - uri: /slide/
+- token: sim
 - parâmetros:
   - titulo (string)
   - descricao (string)
@@ -14,6 +16,7 @@
 ### Atualizar
 - método: PUT
 - uri: /slide/{id}
+- token: sim
 - parâmetros:
   - titulo (string)
   - descricao (string)
@@ -23,3 +26,4 @@
 ### Apagar
 - método: DELETE
 - uri: /slide/{id}
+- token: sim
