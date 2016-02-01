@@ -1,10 +1,12 @@
 ### Visualizando dados do site atual
 - método: GET
 - uri: /
+- token: não
 
 ### Cadastrar Site
 - método: POST
 - uri: /site/
+- token: sim
 - parâmetros:
   - nome (string)
   - dominio (string)
@@ -16,10 +18,12 @@
 ### Visualizando Site
 - método: GET
 - uri: /site/{id}
+- token: sim
 
 ### Atualizando Site
 - método: PUT
 - uri: /site/{id}
+- token: sim
 - parâmetros:
   - nome (string)
   - dominio (string)
@@ -31,3 +35,4 @@
 ### Removendo Site
 - método: DELETE
 - uri: /site/{id}
+- token: sim
