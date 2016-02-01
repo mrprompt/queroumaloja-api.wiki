@@ -4,6 +4,9 @@ A API provê um gerenciamento simples dos produtos e venda online.
 - integração com [SendGrid](http://www.sendgrid.com)
 - integração com [Cloudinary](http://www.cloudinary.com)
 
+## Cabeçalho
+Todas as rotas esperam pelo campo **Site** enviado no cabeçalho, com o identificador único do site atual.
+
 ## Módulos
 - [Início](Index)
 - [Avisos](Avisos)
