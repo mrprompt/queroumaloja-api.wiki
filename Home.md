@@ -13,4 +13,4 @@ A API provê um gerenciamento simples dos produtos e venda via Pagar-me.
 - [Produtos](Produto)
 - [Site](Site)
 - [Slide](Slide)
-- [Gerenciamento de Usuários](Usuário)
+- [Usuários](Usuário)
