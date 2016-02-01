@@ -1,10 +1,12 @@
 ### Listar
 - método: GET
 - uri: /parceiro/
+- token: não
 
 ### Cadastrar
 - método: POST
 - uri: /parceiro/
+- token: sim
 - parâmetros:
   - nome (string)
   - atuacao (string)
@@ -14,6 +16,7 @@
 ### Atualizar
 - método: PUT
 - uri: /parceiro/{id}
+- token: sim
 - parâmetros:
   - nome (string)
   - atuacao (string)
@@ -23,3 +26,4 @@
 ### Apagar
 - método: DELETE
 - uri: /parceiro/{id}
+- token: sim
