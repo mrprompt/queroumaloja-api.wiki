@@ -4,11 +4,11 @@
 - token: não
 
 ### Buscar
-- uri: /produto/busca/
+- uri: /produto/busca/{palavra}
 - método: get
 - token: não
 - parâmetros
-  - busca (string)
+  - palavra (string)
 
 ### Adicionar
 - método: POST
