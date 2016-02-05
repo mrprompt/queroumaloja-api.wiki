@@ -3,6 +3,13 @@
 - uri: /produto/
 - token: não
 
+### Buscar
+- uri: /produto/busca/
+- método: get
+- token: não
+- parâmetros
+  - busca (string)
+
 ### Adicionar
 - método: POST
 - uri: /produto/
