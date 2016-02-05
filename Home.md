@@ -10,7 +10,6 @@ Todas as rotas esperam pelo campo **Site** enviado no cabeçalho, com o identifi
 ## Módulos
 - [Início](Index)
 - [Avisos](Avisos)
-- [Busca](Busca)
 - [Carrinho de Compras](Carrinho)
 - [Oferta de Emprego](Emprego)
 - [Equipe](Equipe)
