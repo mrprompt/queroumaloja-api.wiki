@@ -1,6 +1,7 @@
 A API provê um gerenciamento simples dos produtos e venda online.
 
 - integração com [Pagar-me](http://www.pagar.me)
+- integração com [PagSEguro](http://www.pagseguro.com.br)
 - integração com [SendGrid](http://www.sendgrid.com)
 - integração com [Cloudinary](http://www.cloudinary.com)
 
