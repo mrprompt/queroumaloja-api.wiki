@@ -14,7 +14,7 @@
 - token: sim
 - parâmetros
   - token (string)
-  - tipo (string "local" | "pagarme")
+  - tipo (string "local" | "pagarme" | "pagseguro")
   - valor (inteiro)
   - items (array)
     - produto (string)
