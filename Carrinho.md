@@ -16,7 +16,6 @@
   - token (string)
   - tipo (string "local" | "pagarme" | "pagseguro")
   - valor (real)
-  - comprador: (hash)
   - entrega: (objeto)
     - modalidade: (string) ['pac', 'sedex', 'transportadora', 'moto', 'proprio', 'outro', 'nenhuma']
     - valor: (real)
@@ -28,11 +27,7 @@
 - uri: /carrinho/{id}
 - método: put
 - token: sim
-- parâmetros
-  - token (string)
-  - valor (inteiro)
-  - produto (string)
-  - quantidade (inteiro)
+- parâmetros (mesmos de criar)
 
 ### Apagar
 - uri: /carrinho/{id}
