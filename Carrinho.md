@@ -15,7 +15,11 @@
 - parâmetros
   - token (string)
   - tipo (string "local" | "pagarme" | "pagseguro")
-  - valor (inteiro)
+  - valor (real)
+  - comprador: (hash)
+  - entrega: (objeto)
+    - modalidade: (string) ['pac', 'sedex', 'transportadora', 'moto', 'proprio', 'outro', 'nenhuma']
+    - valor: (real)
   - items (array)
     - produto (string)
     - quantidade (inteiro)
